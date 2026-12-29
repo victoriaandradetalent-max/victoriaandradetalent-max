@@ -35,8 +35,24 @@ Organizational Psychologist · 9+ years in HR · Cancún, Mexico · Spanish (nat
 ## 📂 Portfolio
 
 ### [Giving Effective Feedback (SBI): interactive SCORM course](https://github.com/victoriaandradetalent-max/scorm-demo-course)
-A 5-minute course for team leaders: concept screens, a decision-based scenario with instant feedback, and a knowledge check that reports score and completion to an LMS.
+A 5-minute course for team leaders (English): concept screens, a decision-based scenario with instant feedback, and a knowledge check that reports score and completion to an LMS.
 **[▶ Try it live](https://victoriaandradetalent-max.github.io/scorm-demo-course/)**
+
+### [NOM-035 en 10 minutos: gamified microlearning](https://github.com/victoriaandradetalent-max/nom035-microlearning-demo)
+A Duolingo-style SCORM 1.2 course (Spanish) on Mexico's workplace psychosocial risk standard: pre-test and post-test, XP and streaks, classification and sequencing exercises, branching scenarios, and a topic map of weak areas. Customizable per client.
+**[▶ Try it live](https://victoriaandradetalent-max.github.io/nom035-microlearning-demo/)**
+
+## 🎓 Education & Certifications
+
+| | |
+|---|---|
+| **Master's degree, HR & Talent Management + AI in Business** | ENEB (Barcelona), final grade 9.62/10 |
+| **Diploma, Innovation & Project Management** | ENEB, 250 hours |
+| **Bachelor's degree, Organizational Psychology** | 2015 – 2019 |
+| **Power BI** | Certification |
+| **NOM-035** | Certification |
+| **Advanced Excel & Macros · Agile & Scrum** | Certifications |
+| **SAP SuccessFactors Employee Central** | Certification in progress |
 
 ---
 
