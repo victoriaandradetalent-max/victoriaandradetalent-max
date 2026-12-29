@@ -6,12 +6,12 @@
 
 Organizational Psychologist · 9+ years in HR · Cancún, Mexico · Spanish (native) · English (C1)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victoria_Andrade-1B6A73?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victoria-andrade-606112136)
-[![Demo course](https://img.shields.io/badge/Try_the_demo_course-F2A900?style=for-the-badge&logoColor=white)](https://victoriaandradetalent-max.github.io/scorm-demo-course/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victoria_Andrade-6D3BD2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victoria-andrade-606112136)
+[![Demo course](https://img.shields.io/badge/Try_the_demo_course-3B1D7A?style=for-the-badge&logoColor=white)](https://victoriaandradetalent-max.github.io/scorm-demo-course/)
 
 </div>
 
----
+<img src="divider.svg" alt="" width="100%">
 
 ## 🎯 What I do
 
@@ -25,12 +25,12 @@ Organizational Psychologist · 9+ years in HR · Cancún, Mexico · Spanish (nat
 
 ## 🧰 Toolbox
 
-![SCORM](https://img.shields.io/badge/SCORM_1.2-1B6A73?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-1B6A73?style=flat-square&logo=html5&logoColor=white)
-![Cornerstone](https://img.shields.io/badge/Cornerstone_OnDemand-1B6A73?style=flat-square)
-![SuccessFactors](https://img.shields.io/badge/SAP_SuccessFactors-1B6A73?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-1B6A73?style=flat-square&logo=powerbi&logoColor=white)
-![ROI](https://img.shields.io/badge/Phillips_ROI-1B6A73?style=flat-square)
+![SCORM](https://img.shields.io/badge/SCORM_1.2-6D3BD2?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-6D3BD2?style=flat-square&logo=html5&logoColor=white)
+![Cornerstone](https://img.shields.io/badge/Cornerstone_OnDemand-6D3BD2?style=flat-square)
+![SuccessFactors](https://img.shields.io/badge/SAP_SuccessFactors-6D3BD2?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-6D3BD2?style=flat-square&logo=powerbi&logoColor=white)
+![ROI](https://img.shields.io/badge/Phillips_ROI-6D3BD2?style=flat-square)
 
 ## 📂 Portfolio
 
@@ -54,7 +54,7 @@ A Duolingo-style SCORM 1.2 course (Spanish) on Mexico's workplace psychosocial r
 | **Advanced Excel & Macros · Agile & Scrum** | Certifications |
 | **SAP SuccessFactors Employee Central** | Certification in progress |
 
----
+<img src="divider.svg" alt="" width="100%">
 
 <div align="center">
 <sub>All portfolio content is original and created for this page.</sub>
