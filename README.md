@@ -42,6 +42,10 @@ A 5-minute course for team leaders (English): concept screens, a decision-based 
 A Duolingo-style SCORM 1.2 course (Spanish) on Mexico's workplace psychosocial risk standard: pre-test and post-test, XP and streaks, classification and sequencing exercises, branching scenarios, and a topic map of weak areas. Customizable per client.
 **[▶ Try it live](https://victoriaandradetalent-max.github.io/nom035-microlearning-demo/)**
 
+### [Training ROI Calculator](https://github.com/victoriaandradetalent-max/roi-capacitacion-calculadora)
+A single-file web tool (Spanish) that estimates the return on a training program with the Phillips ROI model: program costs, participant time, productivity gains, avoided turnover, attribution and confidence. Results update live.
+**[▶ Try it live](https://victoriaandradetalent-max.github.io/roi-capacitacion-calculadora/)**
+
 ## 🎓 Education & Certifications
 
 | | |
